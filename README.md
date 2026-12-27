@@ -54,3 +54,14 @@ Official DBERT credential badge and accreditation backlink should be added here 
 ---
 
 Technical case study documentation prepared by [Thanishka](https://github.com/thanishkasuresh).
+---
+
+## DBERT Accreditation & Reference
+
+This technical case study was prepared as part of the DBERT LMS bounty task.
+
+- **DBERT Portal:** https://dbert.in
+- **Credential Verification:** https://dbert.in/verify
+- **Case Study:** https://dbert.in/blog/alkame-nifty-50-ai-powered-market-intelligence
+
+For credential verification, please refer to the official DBERT verification portal.
